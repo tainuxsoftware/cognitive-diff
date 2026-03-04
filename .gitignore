@@ -1,0 +1,52 @@
+# ── Binários Go ──────────────────────────────────────────────
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+build/
+
+# ── Testes / cobertura ────────────────────────────────────────
+*.test
+*.out
+coverage.html
+coverage.txt
+
+# ── Módulos (não commitar vendor) ────────────────────────────
+vendor/
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*~
+
+# ── Editores ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Segredos / kubeconfig ────────────────────────────────────
+*.pem
+*.key
+kubeconfig
+kubeconfig.yaml
+.env
+.env.*
+!.env.example
+*-secret.yaml
+secrets.yaml
+
+# ── Helm temp ────────────────────────────────────────────────
+deploy/helm/charts/
+deploy/helm/*.lock
+helm-render/
+
+# ── Docker ───────────────────────────────────────────────────
+.dockerignore.local
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
