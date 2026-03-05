@@ -5,7 +5,7 @@
 [![OKD](https://img.shields.io/badge/OKD-4.12--4.21-red)](https://okd.io)
 [![CI](https://github.com/tainuxsoftware/cognitive-diff/actions/workflows/ci.yml/badge.svg)](https://github.com/tainuxsoftware/cognitive-diff/actions/workflows/ci.yml)
 
-**TAINUX Cognitive Diff** — Infrastructure change analysis with full contextual impact assessment.
+**TAINUX Cognitive Diff** - Infrastructure change analysis with full contextual impact assessment.
 
 Evaluates every modification to your OKD or OpenShift environment, explains the cascading risks across workloads and dependencies, and surfaces actionable guidance before a single change reaches production.
 
